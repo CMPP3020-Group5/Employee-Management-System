@@ -1,0 +1,162 @@
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): First name: Last name: Date of birth (yyyy-MM-dd): Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): Manager ID (0 for none): Monthly salary: Employee added. ID: 1001
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): First name: Last name: Date of birth (yyyy-MM-dd): Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): 1. Senior Instructor
+2. Junior Instructor
+3. Adjunct Instructor
+Position (1-3): Manager ID (0 for none): Monthly salary: Employee added. ID: 1002
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): First name: Last name: Date of birth (yyyy-MM-dd): Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): 1. IT Support
+2. Developer
+3. System Administrator
+Position (1-3): Manager ID (0 for none): Hourly rate: Hours worked: Employee added. ID: 1003
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Save started.
+Main thread is still running.
+Saved 3 employees to employees.csv.
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee ID: Employee removed.
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee ID: Employee removed.
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): ID: 1001 | Name: Amy Lee | DOB: 1980-03-12 | Dept: Staff | Position: Department Manager | Type: Manager | Pay: 7000.00
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Load started.
+Main thread is still running.
+Loaded 3 employees from employees.csv.
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): ID: 1001 | Name: Amy Lee | DOB: 1980-03-12 | Dept: Staff | Position: Department Manager | Type: Manager | Pay: 7000.00
+ID: 1002 | Name: Jason Wu | DOB: 1990-05-01 | Dept: Staff | Position: Senior Instructor | Type: Full-time | Pay: 4500.00
+ID: 1003 | Name: Sam Low | DOB: 2001-05-20 | Dept: IT | Position: Developer | Type: Part-time | Pay: 1000.00
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): First name: Last name: Date of birth (yyyy-MM-dd): Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): 1. IT Support
+2. Developer
+3. System Administrator
+Position (1-3): Manager ID (0 for none): Hourly rate: Hours worked: Employee added. ID: 1004
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): ID: 1001 | Name: Amy Lee | DOB: 1980-03-12 | Dept: Staff | Position: Department Manager | Type: Manager | Pay: 7000.00
+ID: 1002 | Name: Jason Wu | DOB: 1990-05-01 | Dept: Staff | Position: Senior Instructor | Type: Full-time | Pay: 4500.00
+ID: 1003 | Name: Sam Low | DOB: 2001-05-20 | Dept: IT | Position: Developer | Type: Part-time | Pay: 1000.00
+ID: 1004 | Name: New Hire | DOB: 2002-02-02 | Dept: IT | Position: IT Support | Type: Part-time | Pay: 150.00
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Goodbye.

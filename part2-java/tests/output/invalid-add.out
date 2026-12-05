@@ -1,0 +1,96 @@
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): [ERROR]: please enter a whole number between 1 and 9.
+Choose an option (1-9): [ERROR]: please enter a whole number between 1 and 9.
+Choose an option (1-9): [ERROR]: value cannot be empty.
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): [ERROR]: Employee type must be F, P or M.
+Employee type (F=Full-time, P=Part-time, M=Manager): First name: [ERROR]: value cannot be empty.
+First name: [ERROR]: name cannot contain a comma.
+First name: [ERROR]: name must be at most 30 characters.
+First name: Last name: Date of birth (yyyy-MM-dd): [ERROR]: date of birth cannot be in the future.
+Date of birth (yyyy-MM-dd): [ERROR]: age must be between 16 and 80.
+Date of birth (yyyy-MM-dd): [ERROR]: age must be between 16 and 80.
+Date of birth (yyyy-MM-dd): [ERROR]: invalid date, use yyyy-MM-dd.
+Date of birth (yyyy-MM-dd): [ERROR]: invalid date, use yyyy-MM-dd.
+Date of birth (yyyy-MM-dd): Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): [ERROR]: please enter a whole number between 1 and 4.
+Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): 1. Senior Instructor
+2. Junior Instructor
+3. Adjunct Instructor
+Position (1-3): [ERROR]: please enter a whole number between 1 and 3.
+Position (1-3): [ERROR]: please enter a whole number between 1 and 3.
+Position (1-3): Manager ID (0 for none): [ERROR]: manager not found.
+Manager ID (0 for none): [ERROR]: please enter a whole number between 0 and 999999.
+Manager ID (0 for none): Monthly salary: [ERROR]: salary must be between 1000.00 and 30000.00.
+Monthly salary: [ERROR]: salary must be between 1000.00 and 30000.00.
+Monthly salary: [ERROR]: salary must be between 1000.00 and 30000.00.
+Monthly salary: Employee added. ID: 1001
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): First name: Last name: Date of birth (yyyy-MM-dd): Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): 1. IT Support
+2. Developer
+3. System Administrator
+Position (1-3): Manager ID (0 for none): Hourly rate: [ERROR]: hourly rate must be greater than 0 and at most 200.00.
+Hourly rate: [ERROR]: hourly rate must be greater than 0 and at most 200.00.
+Hourly rate: Hours worked: [ERROR]: hours must be between 0 and 80.
+Hours worked: [ERROR]: hours must be between 0 and 80.
+Hours worked: Employee added. ID: 1002
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): First name: Last name: Date of birth (yyyy-MM-dd): Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): 1. Administrative Assistant
+2. Administrative Coordinator
+3. Administrator
+Position (1-3): Manager ID (0 for none): [ERROR]: manager not found.
+Manager ID (0 for none): Monthly salary: Employee added. ID: 1003
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): ID: 1001 | Name: Al Bo | DOB: 2000-01-01 | Dept: Staff | Position: Senior Instructor | Type: Full-time | Pay: 5000.00
+ID: 1002 | Name: Pat Li | DOB: 2000-01-01 | Dept: IT | Position: IT Support | Type: Part-time | Pay: 1020.00
+ID: 1003 | Name: Al Ng | DOB: 1999-09-09 | Dept: Administration | Position: Administrative Assistant | Type: Full-time | Pay: 3000.00
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Goodbye.

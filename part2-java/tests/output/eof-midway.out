@@ -1,0 +1,14 @@
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): First name: Last name: 
+Input ended.
+Goodbye.
