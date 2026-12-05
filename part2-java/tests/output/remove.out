@@ -1,0 +1,102 @@
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): First name: Last name: Date of birth (yyyy-MM-dd): Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): Manager ID (0 for none): Monthly salary: Employee added. ID: 1001
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): First name: Last name: Date of birth (yyyy-MM-dd): Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): 1. Senior Instructor
+2. Junior Instructor
+3. Adjunct Instructor
+Position (1-3): Manager ID (0 for none): Monthly salary: Employee added. ID: 1002
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee ID: [ERROR]: manager still has direct reports.
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee ID: [ERROR]: employee not found.
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee ID: [ERROR]: please enter a whole number between 1 and 999999.
+Employee ID: [ERROR]: employee not found.
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): [ERROR]: please enter a whole number between 1 and 9.
+Choose an option (1-9): Employee ID: [ERROR]: manager still has direct reports.
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): ID: 1001 | Name: Amy Lee | DOB: 1980-03-12 | Dept: Staff | Position: Department Manager | Type: Manager | Pay: 7000.00
+ID: 1002 | Name: Jason Wu | DOB: 1990-05-01 | Dept: Staff | Position: Senior Instructor | Type: Full-time | Pay: 4500.00
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding)
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Goodbye.
