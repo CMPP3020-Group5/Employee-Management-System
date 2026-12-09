@@ -1,0 +1,51 @@
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): First name: Last name: Date of birth (yyyy-MM-dd): Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): [ERROR]: payroll employees must be full-time
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): First name: Last name: Date of birth (yyyy-MM-dd): Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): 1. Payroll Clerk
+2. Payroll Analyst
+3. Payroll Supervisor
+Position (1-3): Manager ID (0 for none): Monthly salary: Employee added. ID: 1001
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): ID: 1001 | Name: Pat Roll | DOB: 2000-01-01 | Dept: Payroll | Position: Payroll Clerk | Type: Full-time | Pay: 3500.00
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Goodbye.

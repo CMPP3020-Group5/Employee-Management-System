@@ -1,0 +1,45 @@
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Load started.
+Main thread is still running.
+[ERROR]: invalid data in line 3: salary must be between 1000.00 and 30000.00
+[ERROR]: invalid data in line 4: payroll employees must be full-time.
+[ERROR]: invalid data in line 5: Invalid number or date.
+[ERROR]: invalid data in line 6: Unknown type.
+[ERROR]: invalid data in line 7: Expected 10 columns.
+[ERROR]: invalid data in line 8: Manager not found.
+Loaded 2 employees from employees.csv.
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): ID: 1001 | Name: Amy Lee | DOB: 1980-03-12 | Dept: Staff | Position: Department Manager | Type: Manager | Pay: 6000.00
+ID: 1008 | Name: Ok Person | DOB: 1991-02-03 | Dept: IT | Position: Developer | Type: Full-time | Pay: 5000.00
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Goodbye.

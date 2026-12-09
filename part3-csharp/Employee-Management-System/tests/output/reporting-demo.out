@@ -1,0 +1,98 @@
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): No employees found.
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): First name: Last name: Date of birth (yyyy-MM-dd): Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): Manager ID (0 for none): Monthly salary: Employee added. ID: 1001
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): First name: Last name: Date of birth (yyyy-MM-dd): Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): 1. Senior Instructor
+2. Junior Instructor
+3. Adjunct Instructor
+Position (1-3): Manager ID (0 for none): Monthly salary: Employee added. ID: 1002
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): First name: Last name: Date of birth (yyyy-MM-dd): Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): 1. IT Support
+2. Developer
+3. System Administrator
+Position (1-3): Manager ID (0 for none): Hourly rate: Hours worked: Employee added. ID: 1003
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Employee type (F=Full-time, P=Part-time, M=Manager): First name: Last name: Date of birth (yyyy-MM-dd): Department (1=Payroll, 2=Staff, 3=Administration, 4=IT): 1. Administrative Assistant
+2. Administrative Coordinator
+3. Administrator
+Position (1-3): Manager ID (0 for none): Monthly salary: Employee added. ID: 1004
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): === Reporting Demo ===
+Amy Leehas no manager
+Jason Wu submits the monthly report toAmy Lee.
+Sam Low submits the weekly timesheet toAmy Lee.
+Zoe Kimhas no manager
+-> The real class of each object decides which method runs (dynamic binding).
+
+=== SAIT Employee Management System ===
+1. Add employee
+2. Display all employees
+3. Remove employee
+4. Reporting demo (dynamic binding)
+5. Pay demo (static binding
+6. Payroll summary
+7. Save to file (background thread)
+8. Load from file (background thread)
+9. Exit
+Choose an option (1-9): Goodbye.
