@@ -20,7 +20,7 @@ namespace Employee_Management_System
             menus.Add("2. Display all employees");
             menus.Add("3. Remove employee");
             menus.Add("4. Reporting demo (dynamic binding)");
-            menus.Add("5. Pay demo (static binding");
+            menus.Add("5. Pay demo (static binding)");
             menus.Add("6. Payroll summary");
             menus.Add("7. Save to file (background thread)");
             menus.Add("8. Load from file (background thread)");
@@ -46,7 +46,7 @@ namespace Employee_Management_System
                     }
                     catch (EmployeeException e)
                     {
-                        Console.WriteLine(e.Message);
+                        Console.WriteLine("[ERROR]: " + e.Message);
                     }
 
                 }

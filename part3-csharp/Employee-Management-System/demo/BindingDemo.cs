@@ -40,7 +40,7 @@ namespace Employee_Management_System.demo
                 printLine("getPaid(500.0)", fullTime.getPaid(500.0));
                 Console.WriteLine("Part-time (rate 20.00, hours 50):");
                 printLine("getPaid()", partTime.getPaid());
-                printLine("getPaid(10)", partTime.getPaid());
+                printLine("getPaid(10)", partTime.getPaid(10));
 
                 Console.WriteLine("-> The compiler chooses the method from the argument types (static binding).");
 
@@ -53,7 +53,7 @@ namespace Employee_Management_System.demo
 
         private static void printLine(string label, double amount)
         {
-            Console.WriteLine(string.Format("%-19s = %s", label, Employee.formatMoney(amount)));
+            Console.WriteLine(string.Format("{0,-19}= {1}", label, Employee.formatMoney(amount)));
         }
 
     }
