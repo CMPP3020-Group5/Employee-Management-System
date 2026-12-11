@@ -191,7 +191,7 @@ namespace Employee_Management_System
                    employee.getFirstName() + "," +
                    employee.getLastName() + "," +
                    employee.getDateOfBirth().ToString("yyyy-MM-dd") + "," +
-                   employee.getDepartment().getDisplayName() + "," +
+                   employee.getDepartment().getDisplayName().ToUpper() + "," +
                    employee.getPosition() + "," +
                    managerId + "," +
                    payA + "," +

@@ -70,7 +70,7 @@ namespace Employee_Management_System.utils
                     continue;
                 }
 
-                if (!Regex.IsMatch(input.Trim(), @"[+-]?[0-9]+"))
+                if (!Regex.IsMatch(input.Trim(), @"^[+-]?[0-9]+$"))
                 {
                     printError(errorMessage);
                     continue;
@@ -156,7 +156,7 @@ namespace Employee_Management_System.utils
                     continue;
                 }
 
-                if (!Regex.IsMatch(input.Trim(), @"[0-9]+(\.[0-9]+)?"))
+                if (!Regex.IsMatch(input.Trim(), @"^[+-]?[0-9]+(\.[0-9]+)?$"))
                 {
                     printError(errorMessage);
                     continue;
