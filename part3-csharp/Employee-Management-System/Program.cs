@@ -116,7 +116,7 @@ namespace Employee_Management_System
 
             if (employeeType == 'P' && department == Department.PAYROLL)
             {
-                printError("payroll employees must be full-time");
+                printError("payroll employees must be full-time.");
                 return;
             }
 

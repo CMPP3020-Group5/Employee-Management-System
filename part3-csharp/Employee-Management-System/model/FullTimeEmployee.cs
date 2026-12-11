@@ -26,7 +26,7 @@ namespace Employee_Management_System.model
         {
             if(!(monthlySalary >= 1000.00 && monthlySalary <= 30000.00))
             {
-                throw new InvalidDataException("salary must be between 1000.00 and 30000.00");
+                throw new InvalidDataException("salary must be between 1000.00 and 30000.00.");
             }
             this.monthlySalary = monthlySalary;
         }
