@@ -17,7 +17,7 @@ namespace Employee_Management_System.demo
                 return;
             }
 
-            Console.WriteLine("=== Reporting Demo ===");
+            Console.WriteLine("=== Reporting demo ===");
             foreach (Employee employee in employees)
             {
                 employee.reportToManager();
@@ -35,7 +35,7 @@ namespace Employee_Management_System.demo
                 PartTimeEmployee partTime = new PartTimeEmployee("Sample", "Part", new DateOnly(1995, 1, 1), Department.STAFF, "Adjunct Instructor", 20.00, 50);
 
                 Console.WriteLine("=== Pay demo ===");
-                Console.WriteLine("Full-time (monthlys salary 4000.00):");
+                Console.WriteLine("Full-time (monthly salary 4000.00):");
                 printLine("getPaid()", fullTime.getPaid());
                 printLine("getPaid(500.0)", fullTime.getPaid(500.0));
                 Console.WriteLine("Part-time (rate 20.00, hours 50):");

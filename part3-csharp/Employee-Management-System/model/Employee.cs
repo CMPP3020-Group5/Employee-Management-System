@@ -4,6 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using Employee_Management_System.utils.exception;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 using InvalidDataException = Employee_Management_System.utils.exception.InvalidDataException;
 
 namespace Employee_Management_System.model
@@ -74,6 +75,17 @@ namespace Employee_Management_System.model
             {
                 throw new InvalidDataException("date of birth cannot be in the future.");
             }
+            int age = DateOnly.FromDateTime(DateTime.Now).Year - dateOfBirth.Year;
+            if (dateOfBirth > DateOnly.FromDateTime(DateTime.Now).AddYears(-age))
+            {
+                age--;
+            }
+            if (age < 16 || age > 80)
+            {
+                throw new InvalidDataException("age must be between 16 and 80.");
+                
+            }
+            
             this.dateOfBirth = dateOfBirth;
         }
         public Department getDepartment()
@@ -126,12 +138,12 @@ namespace Employee_Management_System.model
         {
             if(manager == null)
             {
-                Console.WriteLine(getFullName() + "has no manager");
+                Console.WriteLine(getFullName() + " has no manager.");
 
             }
             else
             {
-                Console.WriteLine(getFullName() + " " + action + manager.getFullName() + ".");
+                Console.WriteLine(getFullName() + " " + action + " " + manager.getFullName() + ".");
             }
         }
 

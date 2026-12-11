@@ -105,7 +105,7 @@ namespace Employee_Management_System
             if (!File.Exists(fileName))
             {
                 throw new DataFileException(
-                    "Data file not found: " + fileName);
+                    "data file not found: " + fileName);
             }
 
             List<Employee> loaded = new List<Employee>();
@@ -228,8 +228,18 @@ namespace Employee_Management_System
                     }
                 }
 
-                DateOnly dateOfBirth = DateOnly.ParseExact(
-                    parts[4].Trim(), "yyyy-MM-dd");
+                DateOnly dateOfBirth;
+
+                try
+                {
+                    dateOfBirth = DateOnly.ParseExact(
+                        parts[4].Trim(), "yyyy-MM-dd");
+                }
+                catch (FormatException)
+                {
+                    throw new InvalidDataException(
+                        "invalid date, use yyyy-MM-dd.");
+                }
 
                 Department department =
                     Department.fromCode(parts[5].Trim());
@@ -259,7 +269,7 @@ namespace Employee_Management_System
                     if (manager == null)
                     {
                         throw new InvalidDataException(
-                            "Manager not found.");
+                            "manager not found.");
                     }
                 }
 
@@ -317,7 +327,7 @@ namespace Employee_Management_System
             }
             catch (FormatException)
             {
-                throw new InvalidDataException("Invalid number or date.");
+                throw new InvalidDataException("invalid number.");
             }
             catch (OverflowException)
             {

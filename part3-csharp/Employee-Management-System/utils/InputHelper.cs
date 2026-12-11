@@ -23,7 +23,7 @@ namespace Employee_Management_System.utils
 
                 if (input.Trim().Length == 0 || input == null)
                 {
-                    printError("Value cannot be empty.");
+                    printError("value cannot be empty.");
                     continue;
                 }
                 return input.Trim();
@@ -51,7 +51,7 @@ namespace Employee_Management_System.utils
 
         public int readInt(string prompt, int min, int max)
         {
-            return readInt(prompt, min, max, "please enter a whole number between " + min + " and" + max + ".");
+            return readInt(prompt, min, max, "please enter a whole number between " + min + " and " + max + ".");
 
         }
 
@@ -156,7 +156,7 @@ namespace Employee_Management_System.utils
                     continue;
                 }
 
-                if (!Regex.IsMatch(input.Trim(), @"^[+-]?[0-9]+(\.[0-9]+)?$"))
+                if (!Regex.IsMatch(input.Trim(), @"^[0-9]+(\.[0-9]+)?$"))
                 {
                     printError(errorMessage);
                     continue;
