@@ -8,8 +8,10 @@ A command-line Employee Management System. The same program is written in Java a
 
 | Member | Work |
 |---|---|
+| Jiao Wang | Part 1 (UML) |
 | Jason (Jiajun) Wu | Part 2 (Java) |
 | Karina Chiste | Part 3 (C#) |
+| Mohammad Khazaeli | Part 4 (comparison table) |
 
 ## Folders
 
