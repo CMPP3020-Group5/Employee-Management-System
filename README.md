@@ -18,8 +18,7 @@ A command-line Employee Management System. The same program is written in Java a
 | `part1-uml` | Part 1: UML class diagram | [part1-uml/README.md](part1-uml/README.md) |
 | `part2-java` | Part 2: Java program, tests and saved outputs | [part2-java/README.md](part2-java/README.md) |
 | `part3-csharp` | Part 3: C# program | [part3-csharp/README.md](part3-csharp/README.md) |
-
-Part 4 (the Java and C# comparison table) is in the submission zip, not in this repository.
+| `part4-comparison` | Part 4: Java and C# comparison table (Word file) | |
 
 ## How to run
 
